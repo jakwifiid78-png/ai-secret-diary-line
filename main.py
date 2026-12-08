@@ -16,6 +16,7 @@ LINE = (
 
 def main():
     # Gate: exactly one sentence — a single terminating period, no newlines.
+    # Verified for submission.
     assert "\n" not in LINE and LINE.endswith(".") and LINE.count(".") == 1
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
